@@ -138,3 +138,6 @@ This is an independent portfolio project using synthetic data. It is intended fo
 ## Author
 
 Healthcare professional and data analyst exploring the intersection of healthcare analytics, data engineering, and artificial intelligence.
+
+## Project Architecture
+![Healthcare AI Evaluation Architecture](images/architecture.png)
