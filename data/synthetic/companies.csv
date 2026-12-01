@@ -1,0 +1,51 @@
+company_id,company_name,sector,region,contract_status
+1,Alves e Filhos,Logistics,Midwest,active
+2,da Cruz,Manufacturing,Northeast,active
+3,Carvalho Sousa S/A,Education,Northeast,active
+4,Pastor - ME,Logistics,South,active
+5,Alves S/A,Retail,Midwest,active
+6,da Conceição Montenegro - EI,Food Industry,North,active
+7,Novais S.A.,Education,Midwest,active
+8,Câmara,Education,North,active
+9,Pastor,Logistics,South,active
+10,Abreu,Healthcare,Southeast,active
+11,Sampaio Lima Ltda.,Retail,Northeast,active
+12,Cassiano,Logistics,South,active
+13,Teixeira Fernandes S/A,Retail,Northeast,active
+14,Garcia S/A,Retail,Southeast,active
+15,Ferreira,Food Industry,Southeast,active
+16,Aparecida,Education,South,active
+17,Nascimento,Manufacturing,Southeast,active
+18,Garcia S/A,Food Industry,North,active
+19,Pires,Food Industry,Southeast,active
+20,Oliveira,Retail,Northeast,active
+21,Santos Azevedo S/A,Financial Services,Northeast,active
+22,Vargas da Rocha S/A,Education,Northeast,active
+23,Brito Garcia Ltda.,Healthcare,Northeast,active
+24,Porto,Food Industry,North,active
+25,Castro,Manufacturing,Midwest,active
+26,Fogaça,Financial Services,South,active
+27,Rios da Mata e Filhos,Financial Services,Northeast,active
+28,Pereira e Filhos,Healthcare,Southeast,active
+29,Nascimento Siqueira S.A.,Food Industry,Northeast,active
+30,Martins Garcia Ltda.,Manufacturing,Southeast,active
+31,Rodrigues Duarte S/A,Education,Southeast,active
+32,Andrade Dias - ME,Technology,Northeast,active
+33,Azevedo,Manufacturing,North,active
+34,Nunes Silva Ltda.,Healthcare,Southeast,active
+35,Rezende Monteiro - ME,Financial Services,Southeast,active
+36,Casa Grande,Education,Northeast,active
+37,Carvalho,Manufacturing,Southeast,active
+38,Souza Novais - EI,Technology,Southeast,active
+39,Souza,Technology,Northeast,active
+40,Pacheco,Retail,Northeast,active
+41,Fonseca,Retail,South,active
+42,Carvalho Moraes - ME,Logistics,North,active
+43,Sá S/A,Healthcare,North,active
+44,Cassiano e Filhos,Food Industry,Southeast,active
+45,Vieira Rodrigues - ME,Manufacturing,North,active
+46,Gomes - ME,Manufacturing,Southeast,active
+47,Moura,Food Industry,South,active
+48,Novaes,Logistics,Northeast,active
+49,Rodrigues e Filhos,Financial Services,Northeast,active
+50,Rodrigues - EI,Financial Services,Northeast,active
